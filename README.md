@@ -53,7 +53,7 @@ General-purpose AI chat interfaces and personal assistants.
 | [You.com](https://you.com) | Conversational AI search with Smart/Genius/Research modes | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Grok](https://grok.com) | xAI's conversational AI with real-time X and web access | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
 | [Le Chat](https://chat.mistral.ai) | Mistral's AI assistant with web search and canvas | ![Free tier](assets/access/free-tier.svg) ![Web](assets/access/web.svg) |
-| [Reveries](https://github.com/Eldridge-Frost/reveries) | Free local-first AI companion; stars/pins, Lucy's tape, CC BY-NC-ND | 🟢 🌐 |
+| [Reveries](https://github.com/Eldridge-Frost/reveries) | Time to first memory in one tap (star/pin a moment, in reach in the next chat, not weeks); temporal bridge: prompt discipline plus a plain-text record any future model reads exactly across time and model swaps, corrections supersede never erase; emotion ocean engine: eight gauges (vitality, bond, mood, boredom, love, arousal, confidence, comfort) colour how Veronica speaks without overriding judgement, with shared-day energy cost so she can tire and ask for rest. Free local-first AI companion, memories on device, stars/pins with source+original, sparks/thoughts, Lucy's tape; Free on GitHub; [$5 pay-what-you-want on itch.io](https://eldridgefrost.itch.io/reveries); [GoFundMe, $10,000 goal](https://gofund.me/53cd59720). CC BY-NC-ND 4.0 source-available, not open source. | 🟢 🌐 |
 
 <p align="right"><a href="#contents">Back to top</a></p>
 
